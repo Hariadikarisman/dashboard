@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f7f8fc;
+  --bg-white: #ffffff;
+  --bg-sidebar: #363740;
+  --bg-sidebar-hover: #3c3d46;
+  --bg-sidebar-muted: #4b4c57;
+  --bg-table-head: #fcfcfc;
+  --bg-success-soft: #ebf6eb;
+  --border: #ececec;
+  --border-strong: #e7e7e7;
+  --text: #121212;
+  --text-muted: #5b5b5b;
+  --text-subtle: #a4a6b3;
+  --primary: #0177fd;
+  --primary-hover: #005fcb;
+  --primary-soft: #0c9cff;
+  --danger: #e22d05;
+  --warning: #d89b00;
+  --warning-alt: #e49824;
+  --success: #31aa27;
+  --info: #1ca4ff;
+  --sidebar-width: 274px;
+  --header-height: 72px;
+}
+
+@theme inline {
+  --color-page: var(--bg-page);
+  --color-surface: var(--bg-white);
+  --color-sidebar: var(--bg-sidebar);
+  --color-sidebar-hover: var(--bg-sidebar-hover);
+  --color-border: var(--border);
+  --color-ink: var(--text);
+  --color-muted: var(--text-muted);
+  --color-subtle: var(--text-subtle);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --font-sans: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-page);
+  color: var(--text);
+  font-family: var(--font-lato), "Lato", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Hide scrollbars where intentional */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in-right 0.25s ease-out;
+}
